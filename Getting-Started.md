@@ -1,5 +1,5 @@
 # Instaling
-Depending on what you're planning to do, place the `MyMod` folder in the `steamapps/sourcemods` folder, or the Game folder, which will be `Portal 2/`. If you're planning doing it through a Sourcemod, make sure to restart Steam, otherwise it won't show in the library. 
+Depending on what you're planning to do, place the `MyMod` folder in the `steamapps/sourcemods` folder, or the Game folder, which will be `Portal 2/`. If you're planning doing it through a Sourcemod, make sure to restart Steam, otherwise it won't show in the library. <br>
 **Note: You can change the name of the folder to anything, For example, Portal4**
 
 # VPK files
