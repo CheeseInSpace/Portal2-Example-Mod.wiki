@@ -43,3 +43,7 @@ When you did that, open **VTFEdit Reloaded**, go to File, Create New -> VTF, the
 In the options, turn off "resize", and in advanced, set the version to 7.5. Then just go to "file" -> "Save As" and set the name to `portal2logo.vtf`. 
 Place the VTF in `materials/vgui/`.
 
+## Changing the Spinner
+You'll need to Prepare 8 images. After you have them ready, Open **VTFEdit**, Go to "Create New" -> "VTF" and select your images. In my case, it will look something like this
+![Image Of VTFEdit Reloaded](https://github.com/CheeseInSpace/Portal2-Example-Mod/blob/master/res/wiki/VTFEdit_Reloaded_example.png) <br>
+Make sure you have 7 frames, and go ahead and export it. Place it in `materials/vgui/`, and you should be done.
