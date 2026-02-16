@@ -1,6 +1,8 @@
 # Things outside of `pak_01dir`
 ## Game Info
-Just edit inside the `gameinfo.txt` The `game` and `tittle` from `MyMod` to the name of your mod.
+Just edit inside the `gameinfo.txt` The `game` and `tittle` from `MyMod` to the name of your mod. <br>
+**NOTE: You will have to restart Steam, so the name changes**
+
 
 ## Icons and stuff
 Icons will be located in `resource/`. You will need to edit/make the following files: 
@@ -8,7 +10,8 @@ Icons will be located in `resource/`. You will need to edit/make the following f
 * `icon.tga` -> **16x16**
 * `icon_big.tga` -> **32x32**
 
-All you have to do is replace them with your own Icons.
+All you have to do is replace them with your own Icons. <br>
+**NOTE: You will have to restart Steam, so the Icons change**
 
 ## Subtitles and UI
 Your mod should have these:
@@ -37,6 +40,6 @@ You're gonna need to have [VTFEdit Reloaded](https://github.com/Sky-rym/VTFEdit-
 Create an image with the Program you prefer, and set the Width to 512 and Height to 128. Now create your logo.
 
 When you did that, open **VTFEdit Reloaded**, go to File, Create New -> VTF, then pick your saved file (for Example, portal2logo.png). 
-In the options, turn off "resize", and in advanced set the version to 7.5. Then just go to "file" -> "Save As" and set the name to `portal2logo.vtf`. 
+In the options, turn off "resize", and in advanced, set the version to 7.5. Then just go to "file" -> "Save As" and set the name to `portal2logo.vtf`. 
 Place the VTF in `materials/vgui/`.
 
