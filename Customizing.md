@@ -5,7 +5,7 @@ Just edit inside the `gameinfo.txt` The `game` and `tittle` from `MyMod` to the 
 
 
 ## Icons and stuff
-Icons will be located in `resource/`. You will need to edit/make the following files: 
+Icons will be located in the `resource` folder. You will need to edit/make the following files: 
 * `game.ico` -> **256x256**
 * `icon.tga` -> **16x16**
 * `icon_big.tga` -> **32x32**
@@ -14,7 +14,7 @@ All you have to do is replace them with your own Icons. <br>
 **NOTE: You will have to restart Steam, so the Icons change**
 
 ## Subtitles and UI
-Your mod should have these:
+In the `Resource` folder, Your mod should have these:
 * `subtitles_english.txt`
 * `[NameOfYourMod]_english.txt` (Depends on the mod folder. If it's named `Portal4`, it will be `Portal4_english.txt`)
 * `basemodui_english.txt`
