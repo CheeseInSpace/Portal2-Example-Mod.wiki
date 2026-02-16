@@ -18,7 +18,7 @@ In the `Resource` folder, Your mod should have these:
 * `[NameOfYourMod]_english.txt` (Depends on the mod folder. If it's named `Portal4`, it will be `Portal4_english.txt`)
 * `basemodui_english.txt`
 
-In `basemodui_english.txt`, make sure to change `"My Mod"` in the 1709's line. <br> The `subtitles_english.txt` file is just used for subtitles. Currently, see the [VDC page about subtitles](https://developer.valvesoftware.com/wiki/Closed_Captions) to get a better understanding. 
+In `basemodui_english.txt`, make sure to change `"My Mod"` in the 1709's line. <br> The `subtitles_english.txt` file is used for subtitles. Currently, see the [VDC page about subtitles](https://developer.valvesoftware.com/wiki/Closed_Captions) to get a better understanding. 
 
 ## Replacing the Main Menu Video
 In order to do that, you're gonna need [Rad Game Tools](https://www.radgametools.com/bnkdown.htm). Download the first one, and extract it using the password `RAD`. <br>
@@ -27,7 +27,7 @@ After installing it, Open "Rad Game Tools", and find your Video file (Without so
 When it's done, place the `.bik` file in the `media/` folder, and change the name, depending on the Act (Look bellow in the "Changing the Main Menu Music" for information about Acts)
 
 ## Customizing the "Play Singleplayer"
-**Important: Make sure to compile `pak01_dir`, even if you haven't edited it yet, since it changes the main menu layout** <br>
+**IMPORTANT: Make sure to compile `pak01_dir`, even if you haven't edited it yet, since it changes the main menu layout** <br>
 Currently, when you go to "Play Singleplayer", you're gonna have "New Game", "Continue" and "Chapter Selection" with only 1 Chapter. To add/remove things, you'll need to edit `scripts/extras.txt`. It's pretty easy to do. You just have to change some stuff. An example:
 ```
 "chapter2"
@@ -42,7 +42,7 @@ Currently, when you go to "Play Singleplayer", you're gonna have "New Game", "Co
 # Stuff in the `pak01_dir` folder
 Things that will need modifying in the `pak01_dir` folder.
 ## Changing the Main Menu Music
-**Important: `.wav` files can only be used, with the sample rate to 44100Hz. Software like [Audacity](https://www.audacityteam.org/) can be used to export sounds in the `.wav` format.**
+**IMPORTANT: `.wav` files can only be used, with the sample rate to 44100Hz. Software like [Audacity](https://www.audacityteam.org/) can be used to export sounds in the `.wav` format.**
 
 Main menu music will be located in `sound/music/mainmenu/` under the names `portal2_background01.wav`, And up for 05. Something important to note, is that Portal 2 has Act's, so if you're in (for Example) sp_a2_bts01, The main menu will use the `portal2_background02.wav` music, and the `menu_act02.bik` video. Just replace the Sound files with your own music.
 
