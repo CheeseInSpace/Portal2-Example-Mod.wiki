@@ -3,7 +3,6 @@
 Just edit inside the `gameinfo.txt` The `game` and `tittle` from `MyMod` to the name of your mod. <br>
 **NOTE: You will have to restart Steam, so the name changes**
 
-
 ## Icons and stuff
 Icons will be located in the `resource` folder. You will need to edit/make the following files: 
 * `game.ico` -> **256x256**
@@ -26,6 +25,19 @@ In order to do that, you're gonna need [Rad Game Tools](https://www.radgametools
 After installing it, Open "Rad Game Tools", and find your Video file (Without sound). Then just select it, and click on "Bink It!" 
 ![Settings In Rad Game Tools](https://github.com/CheeseInSpace/Portal2-Example-Mod/blob/master/res/wiki/RadGameToolsSettings.png) <br>
 When it's done, place the `.bik` file in the `media/` folder, and change the name, depending on the Act (Look bellow in the "Changing the Main Menu Music" for information about Acts)
+
+## Customizing the "Play Singleplayer"
+**Important: Make sure to compile `pak01_dir`, even if you haven't edited it yet, since it changes the main menu layout** <br>
+Currently, when you go to "Play Singleplayer", you're gonna have "New Game", "Continue" and "Chapter Selection" with only 1 Chapter. To add/remove things, you'll need to edit `scripts/extras.txt`. It's pretty easy to do. You just have to change some stuff. An example:
+```
+"chapter2"
+{
+	"title"		"Chapter 2"
+	"subtitle"	"Surface"
+	"map"   "sp_a2_outside"
+	"pic"		"vgui/chapters/chapter2"
+}
+```
 
 # Stuff in the `pak01_dir` folder
 Things that will need modifying in the `pak01_dir` folder.
