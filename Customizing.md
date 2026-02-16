@@ -47,3 +47,17 @@ Place the VTF in `materials/vgui/`.
 You'll need to Prepare 8 images. After you have them ready, Open **VTFEdit**, Go to "Create New" -> "VTF" and select your images. In my case, it will look something like this
 ![Image Of VTFEdit Reloaded](https://github.com/CheeseInSpace/Portal2-Example-Mod/blob/master/res/wiki/VTFEdit_Reloaded_example.png) <br>
 Make sure you have 7 frames, and go ahead and export it. Place it in `materials/vgui/`, and you should be done.
+
+## Changing the Backgrounds
+This is pretty easy, and only requries you to make VTF's again. Something important, is that they have to have the 2 sides the same, even in Widescreen. I'll be going with 2048x2048. You can go with any size you want, as long as it's to the power of 2. <br>
+First, I'm gonna replace the contents of `materials/console/`. I'm not gonna explain how to make a texture again, since we already did it a couple of times. You're gonna want everything on the left side ticked off, then export. The files to replace are as followed.
+* `portal2_product_1.vtf`
+* `portal2_product_1_widescreen.vtf`
+* `portal2_product_2.vtf`
+* `portal2_product_2_widescreen.vtf`
+You can make 2 images, for `portal2_product_1.vtf` and `portal2_product_2.vtf`, but I'm gonna go with only one.
+
+Now for the loading screens in acts, you're gonna have the same things to keep in mind like with the previus one, but now when making the texture, click "No Mipmap" and "No Level Of Detail" on the left, then just export and change the files in `materials\vgui\loading_screens\`. I recommend you opening them in VTFEdit to see how they look, and then replacing them. There are too many of them for me to type out, so like I said, check them out yourself.
+
+# Note
+I'm not gonna go in full detail how to replace other materials, since it's pretty easy, and you're lost, I recommend checking out a tutorial on VTF's.
