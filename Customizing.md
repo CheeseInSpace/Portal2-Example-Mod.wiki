@@ -1,6 +1,6 @@
 # Things outside of `pak_01dir`
 ## Game Info
-GameInfo.txt is a [KeyValues](https://developer.valvesoftware.com/wiki/KeyValues) config file that describes a Source mod. You're gonna want to change "MyMod" to the name of your mod, and you should be done. <br>
+`GameInfo.txt` is a [KeyValues](https://developer.valvesoftware.com/wiki/KeyValues) config file that describes a Source mod. In `GameInfo.txt`, You're gonna want to change "MyMod" to the name of your mod, and you should be done. <br>
 **NOTE: You will have to restart Steam, so the name changes**
 
 ## Icons and stuff
