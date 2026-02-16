@@ -18,13 +18,18 @@ Your mod should have these:
 
 In `basemodui_english.txt`, make sure to change `"My Mod"` in the 1709's line. <br> The `subtitles_english.txt` file is just used for subtitles. Currently, see the [VDC page about subtitles](https://developer.valvesoftware.com/wiki/Closed_Captions) to get a better understanding. 
 
+## Replacing the Main Menu Video
+In order to do that, you're gonna need [Rad Game Tools](https://www.radgametools.com/bnkdown.htm). Download the first one, and extract it using the password `RAD`. <br>
+After installing it, Open "Rad Game Tools", and find your Video file (Without sound). Then just select it, and click on "Bink It!" 
+![Settings In Rad Game Tools](https://github.com/CheeseInSpace/Portal2-Example-Mod/blob/master/res/wiki/RadGameToolsSettings.png) <br>
+When it's done, place the `.bik` file in the `media/` folder, and change the name, depending on the Act (Look bellow in the "Changing the Main Menu Music" for information about Acts)
 
 # Stuff in the `pak01_dir` folder
 Things that will need modifying in the `pak01_dir` folder.
 ## Changing the Main Menu Music
 **Important: `.wav` files can only be used, with the sample rate to 44100Hz. Software like [Audacity](https://www.audacityteam.org/) can be used to export sounds in the `.wav` format.**
 
-Main menu music will be located in `sound/music/mainmenu/` under the names `portal2_background01.wav`, And up for 05. Something important to note, is that Portal 2 has Act's, so if you're in (for Example) sp_a2_bts01, The main menu will use the `portal2_background02.wav` music, and the `menu_act02.bik` video (more on that later). Just replace the Sound files with your own music.
+Main menu music will be located in `sound/music/mainmenu/` under the names `portal2_background01.wav`, And up for 05. Something important to note, is that Portal 2 has Act's, so if you're in (for Example) sp_a2_bts01, The main menu will use the `portal2_background02.wav` music, and the `menu_act02.bik` video. Just replace the Sound files with your own music.
 
 ## Changing the Logo
 You're gonna need to have [VTFEdit Reloaded](https://github.com/Sky-rym/VTFEdit-Reloaded/releases) (Or just [VTFEdit](https://developer.valvesoftware.com/wiki/VTFEdit) )
