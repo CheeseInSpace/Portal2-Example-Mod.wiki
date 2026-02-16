@@ -20,12 +20,18 @@ In the `Resource` folder, Your mod should have these:
 
 In `basemodui_english.txt`, make sure to change `"My Mod"` in the 1709's line. <br> The `subtitles_english.txt` file is used for subtitles. Currently, see the [VDC page about subtitles](https://developer.valvesoftware.com/wiki/Closed_Captions) to get a better understanding. 
 
-## Replacing the Main Menu Video
+## Replacing Videos
 In order to do that, you're gonna need [Rad Game Tools](https://www.radgametools.com/bnkdown.htm). Download the first one, and extract it using the password `RAD`. <br>
 After installing it, Open "Rad Game Tools", and find your Video file (Without sound). Then just select it, and click on "Bink It!" 
 ![Settings In Rad Game Tools](https://github.com/CheeseInSpace/Portal2-Example-Mod/blob/master/res/wiki/RadGameToolsSettings.png) <br>
 When it's done, place the `.bik` file in the `media/` folder, and change the name, depending on the Act (Look bellow in the "Changing the Main Menu Music" for information about Acts)
 
+Same Applies for intro movies. The game checks inside `media/startupvids.txt`, and then plays them when launching the game. You can change it from `valve.bik` to whatever `.bik` file you want. Multiple videos can be played on startup. <br>
+Example from **Portal Stories: Mel**
+```
+media/Prism_Studios.bik
+media/source.bik
+```
 ## Customizing the "Play Singleplayer"
 **IMPORTANT: Make sure to compile `pak01_dir`, even if you haven't edited it yet, since it changes the main menu layout** <br>
 Currently, when you go to "Play Singleplayer", you're gonna have "New Game", "Continue" and "Chapter Selection" with only 1 Chapter. To add/remove things, you'll need to edit `scripts/extras.txt`. It's pretty easy to do. You just have to change some stuff. An example:
