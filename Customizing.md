@@ -72,7 +72,7 @@ First, I'm gonna replace the contents of `materials/console/`. I'm not gonna exp
 * `portal2_product_1.vtf`
 * `portal2_product_1_widescreen.vtf`
 * `portal2_product_2.vtf`
-* `portal2_product_2_widescreen.vtf`
+* `portal2_product_2_widescreen.vtf` <br>
 You can make 2 images, for `portal2_product_1.vtf` and `portal2_product_2.vtf`, but I'm gonna go with only one.
 
 Now for the loading screens in acts, you're gonna have the same things to keep in mind like with the previus one, but now when making the texture, click "No Mipmap" and "No Level Of Detail" on the left, then just export and change the files in `materials\vgui\loading_screens\`. I recommend you opening them in VTFEdit to see how they look, and then replacing them. There are too many of them for me to type out, so like I said, check them out yourself.
